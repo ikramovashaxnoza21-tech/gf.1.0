@@ -1,0 +1,29 @@
+table,tr,th,td{
+    text-align: center;
+    font-size: 24px;
+    border: 3px solid black;
+    border-collapse: collapse;
+    width: 900px;
+    height: 40px;
+}   
+
+.gf1{
+ background-color: yellow;
+}
+.gf2{
+    background-color: red;
+    color: white;
+}
+.gf3{
+    background-color: green;
+    color: white;
+}
+.gf{
+    background-color: aqua;
+}
+.gf4{
+    color: rgb(29, 29, 114);
+}
+.gf5{
+background-color: rgba(50, 106, 210, 0.59);
+}
